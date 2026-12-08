@@ -15115,5 +15115,70 @@
     "schwester_id": null,
     "schwester_titel": null,
     "erstellt_am": "2026-11-24"
+  },
+  {
+    "id": 236,
+    "titel": "DURCH DIE FÄNGERZONE DRIBBELN",
+    "quell_trainingseinheit": "",
+    "grafik_url": "https://coachunited.de/images/uebungen/uebung-236-durch-die-faengerzone-dribbeln.webp",
+    "grafik_dateiname": "durch-die-faengerzone-dribbeln.png",
+    "trainingsphase": "Aufwärmen",
+    "ort": "Halle",
+    "kurzbeschreibung": "Drei Fänger bewachen eine abgetrennte Zone am Hallenende. Wer den richtigen Moment erwischt, dribbelt durch die Zone und legt seinen Ball hinter der Grundlinie ab.",
+    "aufbau": "Trenne am Ende der Halle etwa ein Viertel der Fläche über die ganze Breite mit einer Hütchenreihe ab. Das ist die Fängerzone. In ihr stehen drei Fänger mit roten Leibchen. Alle anderen Kinder tragen blaue Leibchen, haben jeweils einen Ball und verteilen sich in den übrigen drei Vierteln der Halle. Halte eine Stoppuhr bereit.",
+    "durchfuehrung": "Auf dein Startsignal dribbeln die blauen Kinder frei in ihrem Feld. Sie haben eine Minute Zeit, einen günstigen Moment abzupassen, durch die Fängerzone zu dribbeln und den Ball hinter der Grundlinie abzulegen. Die Fänger dürfen ihre Zone nicht verlassen und versuchen, den Ball wegzuspielen. Wer den Ball verliert, holt ihn zurück ins Dribbelfeld und startet einen neuen Versuch. Nach einer Minute zählt ihr die abgelegten Bälle. Danach werden neue Fänger bestimmt.",
+    "varianten": "",
+    "quell_url": "",
+    "jugend": [
+      "G-Jugend",
+      "F-Jugend",
+      "E-Jugend",
+      "D-Jugend"
+    ],
+    "skills": [
+      "Dribbeln",
+      "Ballkontrolle",
+      "Zweikampf",
+      "Raumverhalten"
+    ],
+    "coaching_fokus": "• Kopf hoch und die Fänger beobachten; • Auf die Lücke warten und dann mit Tempo starten; • Den Ball eng am Fuß führen, wenn ein Fänger nah ist",
+    "leichter_machen": "• Nur zwei Fänger einsetzen; • Fängerzone schmaler abstecken; • Fänger dürfen nur gehen",
+    "schwerer_machen": "• In zwei oder drei Teams mit verschiedenen Leibchen spielen und zählen, welches Team die meisten Bälle ablegt; • Vier Fänger einsetzen; • Nur mit dem schwächeren Fuß dribbeln",
+    "alt_titel": "",
+    "seo_keyword": "Dribbeln Aufwärmen Halle",
+    "url_slug": "durch-die-faengerzone-dribbeln",
+    "seo_meta_description": "Aufwärmspiel für die Halle: An drei Fängern vorbei durch die Zone dribbeln und den Ball hinter der Grundlinie ablegen. Für G bis D Jugend.",
+    "grafik_alt_text": "Halle mit abgetrennter Fängerzone rechts, drei Fänger in Rot und viele dribbelnde Kinder in Blau.",
+    "grafik_description": "Die Grafik zeigt eine Halle, in der rechts eine Hütchenreihe etwa ein Viertel der Fläche abtrennt. Darin stehen drei Fänger mit roten Leibchen. Links dribbeln Kinder mit blauen Leibchen, eines dribbelt gerade durch die Zone. An der rechten Wand liegen abgelegte Bälle, unten steht der Trainer mit Stoppuhr.",
+    "grafik_title": "Durch die Fängerzone dribbeln",
+    "grafik_caption": "Ein blaues Kind nutzt die Lücke zwischen den Fängern und dribbelt durch die Zone.",
+    "faq": [
+      {
+        "frage": "Wie viele Spieler brauche ich für diese Übung?",
+        "antwort": "Ab etwa acht Kindern: drei Fänger und mindestens fünf Dribbler. Bei großen Gruppen setzt du vier Fänger ein."
+      },
+      {
+        "frage": "Wie lange sollte die Übung dauern?",
+        "antwort": "Etwa 10 Minuten. Eine Runde dauert eine Minute, danach werden die Fänger getauscht."
+      },
+      {
+        "frage": "Ab welchem Alter ist diese Übung geeignet?",
+        "antwort": "Von der G- bis zur D-Jugend. Bei den Jüngeren hilft eine schmalere Zone oder ein Fänger weniger."
+      }
+    ],
+    "status": "veroeffentlicht",
+    "referenz_grafik_url": "",
+    "quell_kategorie": "",
+    "ist_gecrawlt": false,
+    "schwester_gruppen": [],
+    "grafik_hash": "4a9a386dc0d5d39a47ec3144ae03f790b7683ff9",
+    "original_aufbau": "",
+    "original_durchfuehrung": "",
+    "original_varianten": "",
+    "original_coaching_fokus": "",
+    "schwester_ids": [],
+    "schwester_id": null,
+    "schwester_titel": null,
+    "erstellt_am": "2026-12-08"
   }
 ]
