@@ -15125,8 +15125,8 @@
     "trainingsphase": "Aufwärmen",
     "ort": "Halle",
     "kurzbeschreibung": "Drei Fänger bewachen eine abgetrennte Zone am Hallenende. Wer den richtigen Moment erwischt, dribbelt durch die Zone und legt seinen Ball hinter der Grundlinie ab.",
-    "aufbau": "Trenne am Ende der Halle etwa ein Viertel der Fläche über die ganze Breite mit einer Hütchenreihe ab. Das ist die Fängerzone. In ihr stehen drei Fänger mit roten Leibchen. Alle anderen Kinder tragen blaue Leibchen, haben jeweils einen Ball und verteilen sich in den übrigen drei Vierteln der Halle. Halte eine Stoppuhr bereit.",
-    "durchfuehrung": "Auf dein Startsignal dribbeln die blauen Kinder frei in ihrem Feld. Sie haben eine Minute Zeit, einen günstigen Moment abzupassen, durch die Fängerzone zu dribbeln und den Ball hinter der Grundlinie abzulegen. Die Fänger dürfen ihre Zone nicht verlassen und versuchen, den Ball wegzuspielen. Wer den Ball verliert, holt ihn zurück ins Dribbelfeld und startet einen neuen Versuch. Nach einer Minute zählt ihr die abgelegten Bälle. Danach werden neue Fänger bestimmt.",
+    "aufbau": "Trenne am Ende der Halle etwa ein Viertel der Fläche über die ganze Breite mit einer Hütchenreihe ab. (Es reichen sonst auch einfach zwei Markierungen an den Seiten, zum Beispiel Kästen.) Das ist die Fängerzone. In ihr stehen drei Fänger mit roten Leibchen. Alle anderen Kinder tragen blaue Leibchen, haben jeweils einen Ball und verteilen sich in den übrigen drei Vierteln der Halle. Halte eine Stoppuhr bereit.",
+    "durchfuehrung": "Auf dein Startsignal dribbeln die blauen Kinder frei in ihrem Feld. Sie haben eine Minute Zeit, einen günstigen Moment abzupassen, durch die Fängerzone zu dribbeln und den Ball hinter der Grundlinie abzulegen. Die Fänger dürfen ihre Zone nicht verlassen und versuchen, den Ball wegzuspielen. Wer den Ball verliert, holt ihn zurück ins Dribbelfeld und startet einen neuen Versuch. Nach einer Minute zählt ihr die abgelegten Bälle. Schafft es das Team, innerhalb der Zeit alle Bälle an den Fängern vorbeizubekommen? Danach werden neue Fänger bestimmt.",
     "varianten": "",
     "quell_url": "",
     "jugend": [
@@ -15143,7 +15143,7 @@
     ],
     "coaching_fokus": "• Kopf hoch und die Fänger beobachten; • Auf die Lücke warten und dann mit Tempo starten; • Den Ball eng am Fuß führen, wenn ein Fänger nah ist",
     "leichter_machen": "• Nur zwei Fänger einsetzen; • Fängerzone schmaler abstecken; • Fänger dürfen nur gehen",
-    "schwerer_machen": "• In zwei oder drei Teams mit verschiedenen Leibchen spielen und zählen, welches Team die meisten Bälle ablegt; • Vier Fänger einsetzen; • Nur mit dem schwächeren Fuß dribbeln",
+    "schwerer_machen": "• Vier Fänger einsetzen; • Nur mit dem schwächeren Fuß dribbeln",
     "alt_titel": "",
     "seo_keyword": "Dribbeln Aufwärmen Halle",
     "url_slug": "durch-die-faengerzone-dribbeln",
@@ -15155,15 +15155,15 @@
     "faq": [
       {
         "frage": "Wie viele Spieler brauche ich für diese Übung?",
-        "antwort": "Ab etwa acht Kindern: drei Fänger und mindestens fünf Dribbler. Bei großen Gruppen setzt du vier Fänger ein."
+        "antwort": "Ab etwa acht Kindern: drei Fänger und mindestens fünf Dribbler."
       },
       {
         "frage": "Wie lange sollte die Übung dauern?",
-        "antwort": "Etwa 10 Minuten. Eine Runde dauert eine Minute, danach werden die Fänger getauscht."
+        "antwort": "Etwa 5 bis 10 Minuten. Eine Runde dauert eine Minute, danach werden die Fänger getauscht."
       },
       {
         "frage": "Ab welchem Alter ist diese Übung geeignet?",
-        "antwort": "Von der G- bis zur D-Jugend. Bei den Jüngeren hilft eine schmalere Zone oder ein Fänger weniger."
+        "antwort": "Von der G- bis zur D-Jugend."
       }
     ],
     "status": "veroeffentlicht",
@@ -15253,7 +15253,7 @@
     "trainingsphase": "Hauptteil",
     "ort": "Halle",
     "kurzbeschreibung": "Zwei schräg gestellte Turnkästen werden zum Mitspieler. Nach dem Doppelpass mit dem Kasten geht es direkt ins Duell gegen den Torhüter.",
-    "aufbau": "Stelle ein Handballtor an die Stirnseite der Halle. Lege an jeden Pfosten einen langen Turnkasten, so dass beide Kästen schräg nach vorne auseinanderlaufen und zusammen ein V bilden. Die Öffnung zeigt in die Halle. Etwa in der Hallenmitte markierst du mit zwei Hütchen den Startpunkt. Dort stehen die Kinder mit je einem Ball an. Ins Tor stellst du einen Torhüter.",
+    "aufbau": "Lege an jeden Pfosten des Tores einen langen Turnkasten, so dass beide Kästen schräg nach vorne auseinanderlaufen und zusammen ein V bilden. Die Öffnung zeigt in die Halle. Etwa in der Hallenmitte markierst du mit zwei Hütchen den Startpunkt. Dort stehen die Kinder mit je einem Ball an. Ins Tor stellst du einen Torhüter.",
     "durchfuehrung": "Das erste Kind dribbelt los und spielt den Ball gegen die Innenseite eines der beiden Kästen. Der Ball prallt zurück in die Mitte vor das Tor. Sobald der Pass gespielt ist, darf der Torhüter sein Tor verlassen und dem Kind entgegenkommen. Das Kind nimmt den Abpraller mit und hat zwei Möglichkeiten: Es schließt mit der Innenseite ab oder geht ins 1 gegen 1 gegen den Torhüter. Vollspannschüsse sind aus der kurzen Entfernung nicht erlaubt. Danach holt das Kind seinen Ball und stellt sich wieder an. Wechsle den Torhüter regelmäßig.",
     "varianten": "",
     "quell_url": "",
@@ -15270,8 +15270,8 @@
       "Torhüter"
     ],
     "coaching_fokus": "• Den Pass fest und genau gegen den Kasten spielen; • Dem Abpraller entgegenlaufen; • Den Torhüter anschauen und dann entscheiden: Schuss oder Ausspielen; • Nur mit der Innenseite schießen",
-    "leichter_machen": "• Der Torhüter bleibt auf der Linie; • Kürzerer Weg zum Kasten",
-    "schwerer_machen": "• Der Torhüter darf schon beim Losdribbeln herauskommen; • Der Abpraller muss mit dem ersten Kontakt mitgenommen werden; • Ein zweites Kind startet gleichzeitig als Verteidiger",
+    "leichter_machen": "• Der Torhüter bleibt auf der Linie",
+    "schwerer_machen": "• Der Abpraller muss mit dem ersten Kontakt mitgenommen werden",
     "alt_titel": "",
     "seo_keyword": "Torschuss Übung Halle",
     "url_slug": "strafraum-duell-nach-doppelpass-mit-kasten",
@@ -15283,7 +15283,7 @@
     "faq": [
       {
         "frage": "Wie viele Spieler brauche ich für diese Übung?",
-        "antwort": "Einen Torhüter und vier bis acht Feldspieler. Bei mehr Kindern baust du eine zweite Station auf der anderen Hallenseite auf."
+        "antwort": "Einen Torhüter und sechs bis zwölf Feldspieler. Bei mehr Kindern baust du eine zweite Station auf der anderen Hallenseite auf."
       },
       {
         "frage": "Wie lange sollte die Übung dauern?",
@@ -15291,7 +15291,7 @@
       },
       {
         "frage": "Ab welchem Alter ist diese Übung geeignet?",
-        "antwort": "Für alle Jahrgänge von der G- bis zur D-Jugend. Bei den Jüngeren bleibt der Torhüter am besten auf der Linie."
+        "antwort": "Für alle Jahrgänge von der G- bis zur D-Jugend."
       }
     ],
     "status": "veroeffentlicht",
