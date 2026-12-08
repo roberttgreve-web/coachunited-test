@@ -15180,5 +15180,68 @@
     "schwester_id": null,
     "schwester_titel": null,
     "erstellt_am": "2026-12-08"
+  },
+  {
+    "id": 237,
+    "titel": "RIESENSPASS AUF DER MATTE",
+    "quell_trainingseinheit": "",
+    "grafik_url": "https://coachunited.de/images/uebungen/uebung-237-riesenspass-auf-der-matte.webp",
+    "grafik_dateiname": "riesenspass-auf-der-matte.png",
+    "trainingsphase": "Aufwärmen",
+    "ort": "Halle",
+    "kurzbeschreibung": "Eine dicke Weichbodenmatte, ein Trainer, der den Ball hochwirft, und lauter Aktionen, die sonst zu gefährlich wären: Seitfallzieher, Hechtsprung, Skorpion-Kick und mehr.",
+    "aufbau": "Lege eine große, dicke Weichbodenmatte in die Mitte der Halle. Die Kinder stellen sich an einer kurzen Seite der Matte in einer Reihe an. Du stehst mit einem Ball an der langen Seite der Matte. Weitere Geräte brauchst du nicht.",
+    "durchfuehrung": "Du sagst eine Aufgabe an. Das erste Kind läuft zur Matte, du wirfst den Ball passend zu, und das Kind führt die Aktion über der Matte aus. Danach holt es den Ball, gibt ihn dir zurück und stellt sich hinten wieder an. Mögliche Aufgaben für alle: Seitfallzieher nach einem hohen Wurf; Ball im Sprung fangen und auf die Matte fallen lassen; Ball mit dem Knie hochspielen; als Torwart zur Seite hechten und den Ball fangen oder wegfausten; Brust stoppen und nach hinten auf die Matte fallen; Drehwurm: einmal um die eigene Achse drehen und dann den Ball stoppen. Ab der E-Jugend kommen der Skorpion-Kick (nach vorne fallen und den Ball mit der Hacke über die Schulter zurückspielen) und der Fallrückzieher dazu. Kopfbälle sind nicht erlaubt.",
+    "varianten": "",
+    "quell_url": "",
+    "jugend": [
+      "F-Jugend",
+      "E-Jugend"
+    ],
+    "skills": [
+      "Koordination",
+      "Ballkontrolle",
+      "Torschuss",
+      "Torhüter"
+    ],
+    "coaching_fokus": "• Erst landen üben, dann mit Ball; • Die Arme zum Abfangen nutzen; • Den Ball bis zum Treffpunkt mit den Augen verfolgen; • Keine Kopfbälle",
+    "leichter_machen": "• Den Ball tiefer und weicher zuwerfen; • Die Aktion zuerst ohne Ball auf der Matte probieren",
+    "schwerer_machen": "• Das Kind ruft vorher selbst seine Aktion; • Zwei Aktionen direkt hintereinander, zum Beispiel Rolle vorwärts und dann Seitfallzieher; • Ein Minitor hinter die Matte stellen und aufs Tor zielen",
+    "alt_titel": "",
+    "seo_keyword": "Aufwärmen Halle Weichbodenmatte",
+    "url_slug": "riesenspass-auf-der-matte",
+    "seo_meta_description": "Aufwärmspiel mit Weichbodenmatte: Seitfallzieher, Hechtsprung und Skorpion-Kick üben, ganz ohne Kopfbälle. Für F- und E-Jugend in der Halle.",
+    "grafik_alt_text": "Vier Bilder: Kinder machen über einer blauen Matte Seitfallzieher, Hechtsprung, Kniestoß und Skorpion-Kick.",
+    "grafik_description": "Die Grafik zeigt vier Bilder derselben Halle mit einer dicken blauen Matte in der Mitte. Links stehen fünf Kinder in einer Reihe an, unten wirft der Trainer den Ball hoch. Das Kind auf der Matte macht jeweils eine andere Aktion: Seitfallzieher, Hechtsprung zum Ball, Ball mit dem Knie spielen und Skorpion-Kick.",
+    "grafik_title": "Riesenspaß auf der Matte",
+    "grafik_caption": "Vier Aufgaben auf der Matte: Seitfallzieher, Hechtsprung, Knie und Skorpion-Kick.",
+    "faq": [
+      {
+        "frage": "Wie viele Spieler brauche ich für diese Übung?",
+        "antwort": "Am besten vier bis acht Kinder pro Matte, damit die Wartezeit kurz bleibt. Bei mehr Kindern legst du eine zweite Matte aus."
+      },
+      {
+        "frage": "Wie lange sollte die Übung dauern?",
+        "antwort": "Etwa 10 bis 15 Minuten. Wechsle die Aufgabe, sobald jedes Kind zwei oder drei Versuche hatte."
+      },
+      {
+        "frage": "Ab welchem Alter ist diese Übung geeignet?",
+        "antwort": "Für die F- und E-Jugend. Skorpion-Kick und Fallrückzieher lässt du erst die E-Jugend machen."
+      }
+    ],
+    "status": "veroeffentlicht",
+    "referenz_grafik_url": "",
+    "quell_kategorie": "",
+    "ist_gecrawlt": false,
+    "schwester_gruppen": [],
+    "grafik_hash": "51b2c442974cbcd687ae5f31f8bc98131eca1b24",
+    "original_aufbau": "",
+    "original_durchfuehrung": "",
+    "original_varianten": "",
+    "original_coaching_fokus": "",
+    "schwester_ids": [],
+    "schwester_id": null,
+    "schwester_titel": null,
+    "erstellt_am": "2026-12-08"
   }
 ]
