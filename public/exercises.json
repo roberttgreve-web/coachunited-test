@@ -15243,5 +15243,70 @@
     "schwester_id": null,
     "schwester_titel": null,
     "erstellt_am": "2026-12-08"
+  },
+  {
+    "id": 238,
+    "titel": "STRAFRAUM-DUELL NACH DOPPELPASS MIT KASTEN",
+    "quell_trainingseinheit": "",
+    "grafik_url": "https://coachunited.de/images/uebungen/uebung-238-strafraum-duell-nach-doppelpass-mit-kasten.webp",
+    "grafik_dateiname": "strafraum-duell-nach-doppelpass-mit-kasten.png",
+    "trainingsphase": "Hauptteil",
+    "ort": "Halle",
+    "kurzbeschreibung": "Zwei schräg gestellte Turnkästen werden zum Mitspieler. Nach dem Doppelpass mit dem Kasten geht es direkt ins Duell gegen den Torhüter.",
+    "aufbau": "Stelle ein Handballtor an die Stirnseite der Halle. Lege an jeden Pfosten einen langen Turnkasten, so dass beide Kästen schräg nach vorne auseinanderlaufen und zusammen ein V bilden. Die Öffnung zeigt in die Halle. Etwa in der Hallenmitte markierst du mit zwei Hütchen den Startpunkt. Dort stehen die Kinder mit je einem Ball an. Ins Tor stellst du einen Torhüter.",
+    "durchfuehrung": "Das erste Kind dribbelt los und spielt den Ball gegen die Innenseite eines der beiden Kästen. Der Ball prallt zurück in die Mitte vor das Tor. Sobald der Pass gespielt ist, darf der Torhüter sein Tor verlassen und dem Kind entgegenkommen. Das Kind nimmt den Abpraller mit und hat zwei Möglichkeiten: Es schließt mit der Innenseite ab oder geht ins 1 gegen 1 gegen den Torhüter. Vollspannschüsse sind aus der kurzen Entfernung nicht erlaubt. Danach holt das Kind seinen Ball und stellt sich wieder an. Wechsle den Torhüter regelmäßig.",
+    "varianten": "",
+    "quell_url": "",
+    "jugend": [
+      "G-Jugend",
+      "F-Jugend",
+      "E-Jugend",
+      "D-Jugend"
+    ],
+    "skills": [
+      "Passen",
+      "Torschuss",
+      "Dribbeln",
+      "Torhüter"
+    ],
+    "coaching_fokus": "• Den Pass fest und genau gegen den Kasten spielen; • Dem Abpraller entgegenlaufen; • Den Torhüter anschauen und dann entscheiden: Schuss oder Ausspielen; • Nur mit der Innenseite schießen",
+    "leichter_machen": "• Der Torhüter bleibt auf der Linie; • Kürzerer Weg zum Kasten",
+    "schwerer_machen": "• Der Torhüter darf schon beim Losdribbeln herauskommen; • Der Abpraller muss mit dem ersten Kontakt mitgenommen werden; • Ein zweites Kind startet gleichzeitig als Verteidiger",
+    "alt_titel": "",
+    "seo_keyword": "Torschuss Übung Halle",
+    "url_slug": "strafraum-duell-nach-doppelpass-mit-kasten",
+    "seo_meta_description": "Doppelpass mit dem Turnkasten, dann ins Duell gegen den Torhüter: Torschussübung für die Halle mit Innenseite und 1 gegen 1. Für G bis D Jugend.",
+    "grafik_alt_text": "Halle mit Handballtor, zwei schräg gestellten Turnkästen im V und einem Kind, das gegen einen Kasten passt.",
+    "grafik_description": "Die Grafik zeigt rechts ein Handballtor mit Torhüter. An den Pfosten stehen zwei lange Turnkästen, die schräg nach vorne ein V bilden. Links stehen fünf Kinder mit Ball an, ein Kind dribbelt los und passt gegen den oberen Kasten. Unten steht der Trainer.",
+    "grafik_title": "Strafraum-Duell nach Doppelpass mit Kasten",
+    "grafik_caption": "Das Kind spielt den Ball gegen den Kasten und nimmt den Abpraller zum Duell mit.",
+    "faq": [
+      {
+        "frage": "Wie viele Spieler brauche ich für diese Übung?",
+        "antwort": "Einen Torhüter und vier bis acht Feldspieler. Bei mehr Kindern baust du eine zweite Station auf der anderen Hallenseite auf."
+      },
+      {
+        "frage": "Wie lange sollte die Übung dauern?",
+        "antwort": "Etwa 15 Minuten. Wechsle den Torhüter alle drei bis vier Minuten."
+      },
+      {
+        "frage": "Ab welchem Alter ist diese Übung geeignet?",
+        "antwort": "Für alle Jahrgänge von der G- bis zur D-Jugend. Bei den Jüngeren bleibt der Torhüter am besten auf der Linie."
+      }
+    ],
+    "status": "veroeffentlicht",
+    "referenz_grafik_url": "",
+    "quell_kategorie": "",
+    "ist_gecrawlt": false,
+    "schwester_gruppen": [],
+    "grafik_hash": "d48e34a32444d3711b912ad2eac8abd4bf75dc3b",
+    "original_aufbau": "",
+    "original_durchfuehrung": "",
+    "original_varianten": "",
+    "original_coaching_fokus": "",
+    "schwester_ids": [],
+    "schwester_id": null,
+    "schwester_titel": null,
+    "erstellt_am": "2026-12-08"
   }
 ]
